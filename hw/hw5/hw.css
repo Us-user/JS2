@@ -1,0 +1,29 @@
+.add{
+    padding: 8px 16px;
+    border: none;
+    border-radius: 14px;
+    background-color: #08106e;
+    color: white;
+    margin-bottom: 6px;
+}
+.main{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+}
+.del{
+    padding: 7px 18px;
+    border: none;
+    background-color: #c60a0a;
+    color: white;
+    border-radius: 14px;
+}
+.ed{
+    padding: 7px 22px;
+    border: none;
+    color: white;
+    border-radius: 14px;
+    background-color: #178f19;
+    margin-left: 20px;
+}

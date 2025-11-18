@@ -1,0 +1,30 @@
+.add{
+    background-color: #1c277d;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 14px;
+    color: white;
+}
+.deletee{
+    border-radius: 18px;
+    background-color: #be1010;
+    padding: 8px 20px;
+    border: none;
+    color: white;
+}
+.editee{
+    border-radius: 18px;
+    padding: 8px 20px;
+    color: white;
+    background-color: #2a9b20;
+    border: none;   
+}
+.search{
+    border-radius: 16px;
+    padding: 4px 10px;
+}
+.dd{
+    border: 2px solig gainsboro;
+    padding: 8px;
+
+}

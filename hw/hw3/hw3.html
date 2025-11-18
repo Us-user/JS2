@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./hw3.css">
+</head>
+
+<body>
+    <div id="q1">
+        <h1>TODO</h1>
+        <svg id="q2" xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="none" stroke="currentColor"
+            stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus">
+            <line x1="25" y1="10" x2="25" y2="40" />
+            <line x1="10" y1="25" x2="40" y2="25" />
+        </svg>
+        <!-- The Modal -->
+        <div id="myModal" class="modal">
+            <!-- Modal content -->
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h1>Add Card</h1>
+                <div class="ll">
+                    <div>
+                        <label for="p1">Title</label>
+                        <input type="text" id="p1" placeholder="placeholder text">
+                    </div>
+                    <div>
+                        <label for="p2">Description</label>
+                        <textarea name="" id="p2" placeholder="placeholder text"></textarea>
+                    </div>
+                    <select id="p3">
+                        <option value="work">work</option>
+                        <option value="study">study</option>
+                        <option value="entertainment">entertainment</option>
+                        <option value="family">family</option>
+                    </select>
+                    <button id="jk">Save</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="qwq">
+        <div class="qw">
+            <div class="w1">
+                <div style="width: 30px; background: blue; height: 30px; border-radius:50%"></div>
+                <h2>work</h2>
+            </div>
+            <div class="w1">
+                <div style="width: 30px; background: purple; height: 30px; border-radius:50%"></div>
+                <h2>study</h2>
+            </div>
+            <div class="w1">
+                <div style="width: 30px; background: green; height: 30px; border-radius:50%"></div>
+                <h2>entertainment</h2>
+            </div>
+            <div class="w1">
+                <div style="width: 30px; background: aqua; height: 30px; border-radius:50%"></div>
+                <h2>family</h2>
+            </div>
+        </div>
+
+        <div id="main"></div>
+    </div>
+
+    <div id="l1" class="l2">
+        <!-- Modal content -->
+        <div class="l3">
+            <span class="l4">&times;</span>
+            <h1>Edit</h1>
+            <div class="ll">
+                <div>
+                    <label for="p1">Title</label>
+                    <input type="text" id="p1" class="n1">
+                </div>
+                <div>
+                    <label for="p2">Description</label>
+                    <textarea name="" id="p2"" class="n2"></textarea>
+                </div>
+                <select id="p3" class="n3">
+                    <option value="work">work</option>
+                    <option value="study">study</option>
+                    <option value="entertainment">entertainment</option>
+                    <option value="family">family</option>
+                </select>
+                <button id="jk1">Edit</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="./hw3.js"></script>
+
+</body>
+
+</html>

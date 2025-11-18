@@ -1,0 +1,45 @@
+.img{
+    width: 170px;
+    border-radius: 50%
+}
+.main{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.btn1{
+    padding: 8px 16px;
+    border: none;
+    border-radius: 16px;
+    color: white;
+    background-color: #6f0707;
+}
+.btn2{
+    padding: 8px 16px;
+    border: none;
+    border-radius: 16px;
+    color: white;
+    background-color: #066109;
+}
+.p2{
+    padding: 4px 8px;
+    border-radius: 14px;
+    color: white;
+    font-weight: 600;
+    width: 90px;
+    margin: 10px auto;
+}
+.add{
+    padding: 8px 14px;
+    border-radius: 14px;
+    color: white;
+    border: none;
+    background-color: #0f1571;
+}
+.box{
+    padding: 8px;
+    border-radius: 20px;
+    background-color: #9b960c8c;
+    width: 200px;
+    flex-direction: column;
+}

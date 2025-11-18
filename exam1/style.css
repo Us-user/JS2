@@ -1,0 +1,110 @@
+#table{
+    width: 80%;
+    margin: auto;
+}
+
+.tr1 th{
+    background-color: rgb(13, 112, 79);
+    padding: 14px 16px;
+    color: white;
+}
+.trd td{
+    padding: 10px;
+    font-size: 20px;
+    width: 20%;
+}
+.trd{
+    background-color: #ddf9e0;
+}
+.st{
+    padding: 5px 14px;
+    color: white;
+    border-radius: 14px;
+}
+.stdiv{
+    display: flex;
+    align-items: center;
+}
+.btn{
+    background-color: #a00404;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 14px;
+    border: none;
+}
+.dm{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.add{
+    padding: 8px 26px;
+    border: none;
+    background-color: #212998;
+    color: white;
+    border-radius: 14px;
+}
+.q1{
+    width: 80%;
+    margin: auto;
+    margin-bottom: 60px;
+    display: flex;
+    gap: 39px;
+}
+.q2{
+    display: flex;
+    gap: 10px;
+}
+.q2 button{
+    background: transparent;
+    border: none;
+    background-color: #373d8b;
+    color: white;
+    border-radius: 20px;
+    padding: 6px 12px;
+}
+.dialog input{
+    padding: 6px 12px;
+    width: 200px;
+
+}
+.dialog{
+    flex-direction: column;
+    gap: 20px;
+}
+.dialog2{
+    flex-direction: column;
+    gap: 20px;
+}
+.save{
+    padding: 4px 10px;
+    background-color: #1e2689;
+    color: white;
+    border: none;
+    border-radius: 6px;
+}
+.ed{
+    border: none;
+    padding: 6px 18px;
+    background-color: #1e2689;
+    color: white;
+    border-radius: 14px;
+}
+.sas{
+    border: none;
+    background-color: rgb(3, 48, 48);
+    padding: 8px 14px;
+    border-radius: 14px;
+    color: white;
+}
+.popo{
+    border: none;
+    background-color: #373d8b;
+    color: white;
+    border-radius: 20px;
+    padding: 6px 12px;
+}
+#name{
+    width: 150px;
+    padding: 6px 1px;
+}

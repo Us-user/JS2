@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./ls.css">
+</head>
+
+<body>
+    <div class="q1">
+        <h1>User List</h1>
+        <div class="q2">
+            <button class="q4"><span>+</span> New</button>
+            <div class="q3">
+                <button class="qw2">LIGHT</button>
+                <button class="qw1">DARK</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="q5">
+        <div class="q6">
+            <div class="q9">
+                <label for="status" class="q10">Status</label>
+                <select name="" id="status">
+                    <option value="allstatus">All status</option>
+                    <option value="Active">Active</option>
+                    <option value="Inactive">Inactive</option>
+                </select>
+            </div>
+            <div class="q11">
+                <label for="city" class="q12">City</label>
+                <select name="" id="city">
+                    <option value="allcities">All cities</option>
+                    <option value="Dushanbe">Dushanbe</option>
+                    <option value="Bokhtar">Bokhtar</option>
+                    <option value="Khujand">Khujand</option>
+                </select>
+            </div>
+        </div>
+        <div class="q8">
+            <label for="inp3" class="q7">Search</label>
+            <input type="search" id="inp3" placeholder="Name, email, etc...">
+        </div>
+    </div>
+
+    <table></table>
+
+
+    <dialog id="dialog">
+        <div style="display: flex; justify-content: space-between;">
+            <h1 class="qw3">Add New</h1>
+            <img src="./img/clear.svg" alt="" class="q14">
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 30px;">
+            <input type="text" placeholder="image link" class="img">
+            <input type="text" placeholder="Name" class="name">
+            <input type="text" placeholder="Surname" class="name2">
+            <input type="email" placeholder="E-mail" class="email">
+            <div class="q9 q13">
+                <label for="status" class="q10">Status</label>
+                <select name="" id="status">
+                    <option value="Active">Active</option>
+                    <option value="Inactive">Inactive</option>
+                </select>
+            </div>
+            <div class="q11 q13">
+                <label for="city" class="q12">City</label>
+                <select name="" id="city">
+                    <option value="Dushanbe">Dushanbe</option>
+                    <option value="Bokhtar">Bokhtar</option>
+                    <option value="Khujand">Khujand</option>
+                </select>
+            </div>
+            <input type="tel" placeholder="Number" class="number">
+            <div style="display: flex; gap: 20px;">
+                <button id="q15">Save</button>
+                <button class="q16">CANCEL</button>
+            </div>
+        </div>
+    </dialog>
+
+    <dialog id="dialog2">
+        <div class="qw4 qw11">
+            <img src="./img/Icon.svg" alt="">
+            <p>View profile</p>
+        </div>
+        <div class="qw4 qw6">
+            <img src="./img/EditFilled.svg" alt="">
+            <p>Edit</p>
+        </div>
+        <div class="qw4 qw5">
+            <img src="./img/DeleteFilled.svg" alt="">
+            <p style="color: red;">Delete</p>
+        </div>
+    </dialog>
+
+    <dialog id="dialog3">
+        <div style="display: flex; justify-content: space-between;">
+            <h1 class="qw3">Add New</h1>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 20px;">
+            <input type="text" class="edimg">
+            <input type="text" class="edname">
+            <input type="text" class="edname2">
+            <input type="text" class="edemail">
+            <div class="q9 q13">
+                <label for="edstatus" class="q10">Status</label>
+                <select name="" id="edstatus" class="qw8">
+                    <option value="Active">Active</option>
+                    <option value="Inactive">Inactive</option>
+                </select>
+            </div>
+            <div class="q11 q13">
+                <label for="edcity" class="q12">City</label>
+                <select name="" id="edcity" class="qw8">
+                    <option value="Dushanbe">Dushanbe</option>
+                    <option value="Bokhtar">Bokhtar</option>
+                    <option value="Khujand">Khujand</option>
+                </select>
+            </div>
+            <input type="tel" placeholder="Number" class="ednumber">
+            <div style="display: flex; gap: 30px;">
+                <button id="qw7" class="qw9">Edit</button>
+                <button class="q16 qw10">Cancel</button>
+            </div>
+        </div>
+    </dialog>
+
+    <dialog id="dialog4">
+    </dialog>
+
+    <div class="main">
+    </div>
+    <script src="./ls.js"></script>
+</body>
+</html>

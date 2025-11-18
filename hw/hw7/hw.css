@@ -1,0 +1,147 @@
+.q1{
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: auto;
+}
+.w1{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.q2{
+    display: flex;
+    width: 80%;
+    margin: auto;
+    justify-content: space-between;
+}
+.main{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    width: 700px;
+}
+.box2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.box4{
+    gap: 4px;
+    display: flex;
+    align-items: center;
+}
+.box3{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.box{
+    border-radius: 16px;
+    width: 280px;
+    padding: 6px 16px;
+    height: 170px;
+}
+.d1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.dialog{
+    width: 400px;
+}
+.d3{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+#tit{
+    width: 90%;
+    margin: auto;
+    padding: 6px;
+    margin-bottom: 20px;
+}
+#desc{
+    width: 90%;
+    margin: auto;
+    padding: 6px;
+    height: 80px;
+    margin-bottom: 18px;
+}
+.save{
+    padding: 8px 22px;
+    background-color: #2196F3;
+    border-radius: 6px;
+    color: white;
+    border: none;
+}
+.save2{
+    padding: 8px 22px;
+    background-color: #2196F3;
+    border-radius: 6px;
+    color: white;
+    border: none;
+}
+.cansel{
+    padding: 8px 22px;
+    border: 1px solid #2196F3;
+    border-radius: 6px;
+    background: transparent;
+    color: #2196F3;
+    font-weight:500;
+}
+.cansel2{
+    padding: 8px 22px;
+    border: 1px solid #2196F3;
+    border-radius: 6px;
+    background: transparent;
+    color: #2196F3;
+    font-weight:500;
+}
+#opt{
+    width: 100px;
+    padding: 4px 8px;
+    margin-bottom: 20px;
+}
+#eopt{
+    width: 100px;
+    padding: 4px 8px;
+    margin-bottom: 20px;
+}
+#etit{
+    width: 90%;
+    margin: auto;
+    padding: 6px;
+    margin-bottom: 20px;
+}
+#edesc{
+    width: 90%;
+    margin: auto;
+    padding: 6px;
+    height: 80px;
+    margin-bottom: 18px;
+}
+.dialog2{
+    width: 400px;
+}
+.sc{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    width: 55%;
+    margin-left: auto;
+    margin-bottom: 20px;
+}
+.search{
+    padding: 4px 8px;
+    border-radius: 5px;
+    outline: none;
+    border: 1px solid gainsboro ;
+}
+#searchselect{
+    padding: 4px 8px;
+    border-radius: 5px;
+    border: 1px solid gainsboro ;
+}
