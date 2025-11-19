@@ -14,5 +14,25 @@
       "sel": "study",
       "status": true
     }
+  ],
+  "list": [
+    {
+      "name": "Umedjon",
+      "age": "22",
+      "id": "1",
+      "status": false
+    },
+    {
+      "name": "Abuumar",
+      "age": "19",
+      "id": "2",
+      "status": false
+    },
+    {
+      "name": "Ravshan",
+      "age": "332",
+      "status": true,
+      "id": "bd2a"
+    }
   ]
 }
