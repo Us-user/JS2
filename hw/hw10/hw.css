@@ -1,0 +1,55 @@
+.box{
+    padding: 6px;
+    border-radius: 14px;
+    background-color: #29cd73;
+    width: 220px;
+    text-align: center;
+}
+.main{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.delete{
+    border-radius: 14px;
+    border: none;
+    padding: 4px 12px;
+    background-color: #d61717;
+    color: white;
+}
+.edit{
+    border-radius: 14px;
+    border: none;
+    padding: 4px 12px;
+    color: white;
+    background-color: #298ecd;
+}
+.form{
+    margin-bottom: 14px;
+}
+.q1{
+    border-radius: 14px;
+    border: none;
+    padding: 6px 12px;
+    color: white;
+	background: 
+		radial-gradient(ellipse farthest-corner at right bottom, #fedb37 0%, #FDB931 8%, #9f7928 30%, #8a6e2f 40%, transparent 80%),
+		radial-gradient(ellipse farthest-corner at left top, #ffffff 0%, #ffffac 8%, #d1b464 25%, #5d4a1f 62.5%, #5d4a1f 100%);
+}
+.info{
+    border-radius: 14px;
+    border: none;
+    padding: 4px 12px;
+    color: white;
+    background-color: #cd6d29;
+}
+.dialog2{
+    text-align: center;
+}
+.cns{
+    border-radius: 14px;
+    border: none;
+    padding: 4px 12px;
+    color: white;
+    background-color: #298ecd;
+}

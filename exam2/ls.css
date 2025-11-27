@@ -1,0 +1,98 @@
+.box{
+    border-radius: 12px;
+    padding: 7px;
+    background-color: #f4dd74;
+    width: 200px;
+    height: 140px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.box:hover{
+    box-shadow: 0 0 10px 4px #edd778c5;
+}
+.del{
+    padding: 4px 12px;
+    background-color: #cf0e0e;
+    color: white;
+    border-radius: 14px;
+    border: none;
+}
+.del:hover{
+    box-shadow: 0 0 10px 4px #db2f2fc5;
+}
+.ed{
+    padding: 4px 14px;
+    background-color: #18cd11;
+    color: white;
+    border-radius: 14px;
+    border: none;
+}
+.ed:hover{
+    box-shadow: 0 0 10px 4px #64e943;
+}
+.q1{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 80%;
+    margin: 20px auto;
+    /* margin-top: 20px;
+    margin-bottom: 20px; */
+}
+.q1 input{
+    padding: 4px 8px;
+    border-radius: 14px;
+    border: 1px solid gainsboro;
+}
+#sselect{
+    padding: 4px 8px;
+    border-radius: 14px;
+    border: 1px solid gainsboro;
+}
+.add{
+    padding: 6px 16px;
+    border-radius: 14px;
+    border: none;
+    background-color: #2052c7;
+    color: white;
+}
+.q2{
+    padding: 5px 14px;
+    border-radius: 14px;
+    border: none;
+    background-color: #415eec;
+    color: white;
+}
+.q3{
+    padding: 5px 14px;
+    border-radius: 14px;
+    border: 1px solid #415eec;
+    background: transparent;
+    color: #415eec;
+}
+.q2:hover{
+    box-shadow: 0 0 6px 2px #14bfbc;
+}
+.q3:hover{
+    box-shadow: 0 0 6px 2px #14bfbc;
+}
+.q4{
+    padding: 4px 8px;
+    border: 1px solid gainsboro;
+    border-radius: 14px;
+}
+.main{
+    display: flex;
+    flex-wrap: wrap-reverse;
+    gap: 20px;
+    width: 80%;
+    margin: auto;
+}
+.box2{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: auto;
+}

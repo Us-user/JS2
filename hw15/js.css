@@ -1,0 +1,44 @@
+.card{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.imgBox{
+    display: flex;
+    gap: 20px;
+    max-width: 200px;
+    overflow-x: auto;
+    margin: auto;
+}
+.main{
+    display: flex;
+    gap: 20px;
+}
+.box{
+    border: 1px solid gainsboro;
+    border-radius: 20px;
+    padding: 8px 20px;
+    text-align: center;
+}
+
+.main button{
+    border-radius: 18px;
+    padding: 6px 14px;
+    border: 1px solid #1d83a5;
+    background-color: white;
+}
+.main button:hover{
+    background-color: #1d83a5;
+    color: white;
+}
+
+.main2{
+    display: flex;
+    gap: 14px;
+}
+.box2{
+    border-radius: 20px;
+    padding: 12px 18px;
+    border: 1px solid gainsboro;
+    text-align: center;
+}

@@ -1,0 +1,25 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "name": "Umar",
+      "surname": "Sharipov",
+      "status": false,
+      "age": 18
+    },
+    {
+      "name": "Umarjon",
+      "surname": "Sharipov",
+      "age": "18",
+      "status": true,
+      "id": "3"
+    },
+    {
+      "name": "ghgg",
+      "surname": "kdlf",
+      "age": "32",
+      "status": true,
+      "id": "1069"
+    }
+  ]
+}

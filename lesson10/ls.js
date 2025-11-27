@@ -15,15 +15,15 @@ let sort=document.querySelector('.sort')
 
 
 
-// sort.onclick=async()=>{
-//     let {data}=await axios(`${api_list}`)
-//     sortUser(data)
-// }
+sort.onclick=async()=>{
+    let {data}=await axios(`${api_list}`)
+    sortUser(data)
+}
 
-// function sortUser(data){
-//     data.sort((a,b)=>a.name.localeCompare(b.name))
-//     get(data)
-// }
+function sortUser(data){
+    data.sort((a,b)=>a.name.localeCompare(b.name))
+    get(data)
+}
 
 sort.onclick=()=>{
     sorted()
@@ -31,7 +31,7 @@ sort.onclick=()=>{
 
 async function sorted() {
     try {
-        let {data}=await axios.get(`${api_list}?_sort=name      `)
+        let {data}=await axios.get(`${api_list}?_sort=name`)
         get(data)
     } catch (error) {
         console.log(error);
